@@ -1,5 +1,5 @@
-# codeberg.org/go-fonts/liberation v0.5.0
-## explicit; go 1.23.0
+# codeberg.org/go-fonts/liberation v0.6.0
+## explicit; go 1.25.0
 codeberg.org/go-fonts/liberation/liberationmonobold
 codeberg.org/go-fonts/liberation/liberationmonobolditalic
 codeberg.org/go-fonts/liberation/liberationmonoitalic
@@ -12,8 +12,8 @@ codeberg.org/go-fonts/liberation/liberationserifbold
 codeberg.org/go-fonts/liberation/liberationserifbolditalic
 codeberg.org/go-fonts/liberation/liberationserifitalic
 codeberg.org/go-fonts/liberation/liberationserifregular
-# codeberg.org/go-latex/latex v0.2.0
-## explicit; go 1.24
+# codeberg.org/go-latex/latex v0.3.0
+## explicit; go 1.25.0
 codeberg.org/go-latex/latex
 codeberg.org/go-latex/latex/ast
 codeberg.org/go-latex/latex/drawtex
@@ -24,11 +24,11 @@ codeberg.org/go-latex/latex/mtex
 codeberg.org/go-latex/latex/mtex/symbols
 codeberg.org/go-latex/latex/tex
 codeberg.org/go-latex/latex/token
-# codeberg.org/go-pdf/fpdf v0.11.1
-## explicit; go 1.21
+# codeberg.org/go-pdf/fpdf v0.12.0
+## explicit; go 1.25.0
 codeberg.org/go-pdf/fpdf
-# git.sr.ht/~sbinet/gg v0.7.0
-## explicit; go 1.24
+# git.sr.ht/~sbinet/gg v0.8.0
+## explicit; go 1.25.0
 git.sr.ht/~sbinet/gg
 # github.com/ajstarks/svgo v0.0.0-20211024235047-1546f124cd8b
 ## explicit; go 1.15
@@ -63,11 +63,11 @@ github.com/gorilla/websocket
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
 github.com/inconshreveable/mousetrap
-# github.com/mattn/go-colorable v0.1.14
+# github.com/mattn/go-colorable v0.1.16
 ## explicit; go 1.18
 github.com/mattn/go-colorable
-# github.com/mattn/go-isatty v0.0.20
-## explicit; go 1.15
+# github.com/mattn/go-isatty v0.0.24
+## explicit; go 1.20
 github.com/mattn/go-isatty
 # github.com/rs/xid v1.6.0
 ## explicit; go 1.16
@@ -83,17 +83,17 @@ github.com/rs/zerolog/log
 # github.com/spf13/cobra v1.10.2
 ## explicit; go 1.15
 github.com/spf13/cobra
-# github.com/spf13/pflag v1.0.10
+# github.com/spf13/pflag v1.1.0
 ## explicit; go 1.12
 github.com/spf13/pflag
-# golang.org/x/crypto v0.52.0
-## explicit; go 1.25.0
+# golang.org/x/crypto v0.61.0
+## explicit; go 1.26.0
 golang.org/x/crypto/internal/alias
 golang.org/x/crypto/internal/poly1305
 golang.org/x/crypto/nacl/secretbox
 golang.org/x/crypto/salsa20/salsa
-# golang.org/x/image v0.41.0
-## explicit; go 1.25.0
+# golang.org/x/image v0.49.0
+## explicit; go 1.26.0
 golang.org/x/image/ccitt
 golang.org/x/image/draw
 golang.org/x/image/font
@@ -104,25 +104,26 @@ golang.org/x/image/font/gofont/goitalic
 golang.org/x/image/font/gofont/goregular
 golang.org/x/image/font/opentype
 golang.org/x/image/font/sfnt
+golang.org/x/image/internal/safemath
 golang.org/x/image/math/f64
 golang.org/x/image/math/fixed
 golang.org/x/image/tiff
 golang.org/x/image/tiff/lzw
 golang.org/x/image/vector
-# golang.org/x/sys v0.45.0
-## explicit; go 1.25.0
+# golang.org/x/sys v0.51.0
+## explicit; go 1.26.0
 golang.org/x/sys/cpu
 golang.org/x/sys/unix
 golang.org/x/sys/windows
-# golang.org/x/text v0.37.0
-## explicit; go 1.25.0
+# golang.org/x/text v0.45.0
+## explicit; go 1.26.0
 golang.org/x/text/encoding
 golang.org/x/text/encoding/charmap
 golang.org/x/text/encoding/internal
 golang.org/x/text/encoding/internal/identifier
 golang.org/x/text/transform
-# gonum.org/v1/plot v0.16.0
-## explicit; go 1.23.0
+# gonum.org/v1/plot v0.17.0
+## explicit; go 1.24.0
 gonum.org/v1/plot
 gonum.org/v1/plot/font
 gonum.org/v1/plot/font/liberation
@@ -137,7 +138,7 @@ gonum.org/v1/plot/vg/vgimg
 gonum.org/v1/plot/vg/vgpdf
 gonum.org/v1/plot/vg/vgsvg
 gonum.org/v1/plot/vg/vgtex
-# google.golang.org/protobuf v1.36.11
+# google.golang.org/protobuf v1.36.12
 ## explicit; go 1.23
 google.golang.org/protobuf/encoding/prototext
 google.golang.org/protobuf/encoding/protowire
