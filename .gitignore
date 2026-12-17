@@ -1,5 +1,6 @@
 tmp/
 build/
+!vendor/
 .env
 logs/.vscode/
 __debug_*
