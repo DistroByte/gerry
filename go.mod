@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/bwmarrin/discordgo v0.29.0
-	github.com/distrobyte/multielo v0.1.3
+	github.com/distrobyte/multielo v0.1.4
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/google/uuid v1.6.0
